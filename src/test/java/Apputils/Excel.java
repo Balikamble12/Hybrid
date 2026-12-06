@@ -1,4 +1,4 @@
-package Utility;
+package Apputils;
 
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
@@ -11,7 +11,7 @@ import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 import org.openqa.selenium.WebElement;
 
 public class Excel {
-	public String fetchExcelData(String path, String sheet, int rownumber, int columnnumber) throws FileNotFoundException {
+	public static String fetchExcelData(String path, String sheet, int rownumber, int columnnumber) throws FileNotFoundException {
 		
 	
 		try{

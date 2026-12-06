@@ -2,13 +2,13 @@ package Test_Runner;
 
 import java.io.FileNotFoundException;
 
+
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
-
+import Apputils.Baseclass;
 import PageObjectModule.PIM_page;
-import Utility.Apputils;
 
-public class PIMRunner extends Apputils {
+public class PIMRunner extends Baseclass {
 	
 	PIM_page pm;
 	

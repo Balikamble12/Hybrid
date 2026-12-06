@@ -1,13 +1,14 @@
 package Test_Runner;
 
 import org.testng.annotations.BeforeMethod;
+
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
+import Apputils.Baseclass;
 import PageObjectModule.Directory;
-import Utility.Apputils;
 
-public class DirectioryRunner extends Apputils {
+public class DirectioryRunner extends Baseclass {
 
 Directory dir;
 

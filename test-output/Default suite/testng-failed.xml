@@ -3,16 +3,17 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Test_Runner.DirectioryRunner">
+      <class name="Test_Runner.AdminRunner">
         <methods>
-          <include name="Beforeclassmethod"/>
-          <include name="BeforeSuitmehtod"/>
-          <include name="driversetup"/>
+          <include name="ValidateAdminFunctionlity"/>
           <include name="close"/>
-          <include name="Directory_functionlity"/>
+          <include name="BeforeSuitmehtod"/>
+          <include name="Beforeclassmethod"/>
           <include name="LaunchApp"/>
+          <include name="initPage"/>
+          <include name="UservalidateusernameClear"/>
         </methods>
-      </class> <!-- Test_Runner.DirectioryRunner -->
+      </class> <!-- Test_Runner.AdminRunner -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

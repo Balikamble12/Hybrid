@@ -1,16 +1,14 @@
 package PageObjectModule;
 
 import org.openqa.selenium.WebDriver;
+
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
+import Apputils.Baseclass;
 
-import Utility.Apputils;
-import Utility.Baseclass;
-
-public class Directory {
+public class Directory extends Baseclass {
 	WebDriver driver;
-	Baseclass base= new Baseclass();
 	
 	@FindBy(id="menu_directory_viewDirectory")
 	WebElement Directory;
@@ -38,7 +36,7 @@ public class Directory {
 	}
 	
 	public void UserSelectJobtitle() {
-		base.dropdowntext(DirectoryJobtitle, "Test Engineer");
+	dropdowntext(DirectoryJobtitle, "Test Engineer");
 		
 	}
 	public void UserClickOnSearch() {

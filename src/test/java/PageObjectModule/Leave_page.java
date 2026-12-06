@@ -2,21 +2,18 @@ package PageObjectModule;
 
 import java.util.List;
 
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.testng.Assert;
-
-import Utility.Baseclass;
-import Utility.Apputils;
+import Apputils.Baseclass;
 
 
-	public class Leave_page {
+	public class Leave_page extends Baseclass{
 		WebDriver driver;
-		Baseclass utils= new Baseclass();
-		
 		@FindBy(linkText = "Leave")
 		WebElement leavebutton;
 		
@@ -75,9 +72,9 @@ import Utility.Apputils;
 		public void userSelectStartLeaveDate() throws InterruptedException {
 		CalenderLeaveStartDate.click();
 		
-       utils.dropdowntext(SelectMonth, "Oct");
+      dropdowntext(SelectMonth, "Oct");
 		
-       utils.dropdowntext(calyear, "2028");
+      dropdowntext(calyear, "2028");
 		
 		WebElement entireTable= Table;
 		List<WebElement> rows= entireTable.findElements(By.tagName("tr"));
@@ -106,8 +103,8 @@ import Utility.Apputils;
 		public void userSelectEndLeaveDate() throws InterruptedException {
 			Thread.sleep(2000);
 			calenderleaveEndDateTtextbox.click();
-			utils.dropdowntext(calyear, "2029");
-			utils.dropdowntext(SelectLeaveEndMonthDate, "Oct");
+		dropdowntext(calyear, "2029");
+			dropdowntext(SelectLeaveEndMonthDate, "Oct");
 		
 		
 		WebElement table= Table;

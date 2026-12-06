@@ -45,7 +45,11 @@
             <artifactId>cucumber-testng</artifactId>
             <version>7.18.1</version>
         </dependency>
-
+<dependency>
+    <groupId>com.aventstack</groupId>
+    <artifactId>extentreports</artifactId>
+    <version>5.1.2</version>
+</dependency>
         <!-- Extent Reports Cucumber 7 -->
         <dependency>
             <groupId>tech.grasshopper</groupId>

@@ -1,16 +1,17 @@
 package Test_Runner;
 
 import org.openqa.selenium.WebDriver;
+
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
+import Apputils.Baseclass;
 import PageObjectModule.Leave_page;
 import PageObjectModule.Login_page;
-import Utility.Apputils;
 
 
-public class LeaveRunner extends Apputils {
+public class LeaveRunner extends Baseclass {
 	
 	
 	Leave_page lm;

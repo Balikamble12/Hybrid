@@ -2,6 +2,7 @@ package PageObjectModule;
 
 import static org.testng.Assert.assertEquals;
 
+
 import java.util.List;
 
 import org.openqa.selenium.WebDriver;
@@ -9,15 +10,13 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.testng.Assert;
+import Apputils.Baseclass;
+import Apputils.readconfig;
 
-import Utility.Apputils;
-import Utility.Baseclass;
-import Utility.readconfig;
-
-public class Admin_page {
+public class Admin_page extends Baseclass {
 
 	WebDriver driver;
-	Baseclass util = new Baseclass();
+
 	readconfig config = new readconfig();
 
 	@FindBy(id = "menu_admin_viewAdminModule")
@@ -59,7 +58,7 @@ public class Admin_page {
 	}
 
 	public void userSelectUserRole() {
-		util.dropdowntext(Adminuserrole, "Admin");
+	dropdowntext(Adminuserrole, "Admin");
 	}
 
 	public void userEnterEmpName() {
@@ -69,7 +68,7 @@ System.out.println("test");
 
 	public void UserSelectStatus() throws InterruptedException {
 
-		util.dropdowntext(AdminUserstatus, "Enabled");
+	 dropdowntext(AdminUserstatus, "Enabled");
 		System.out.println("Demo");
 		
 		

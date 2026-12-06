@@ -6,13 +6,13 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.testng.Assert;
 
-import Utility.readconfig;
+import Apputils.Baseclass;
+import Apputils.readconfig;
 
 
-public class Login_page {
+public class Login_page extends Baseclass {
 	WebDriver driver;
 	readconfig config= new readconfig();
-
 	@FindBy(id = "txtUsername")
 	WebElement UserClickOnUsername;
 

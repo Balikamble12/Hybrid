@@ -2,22 +2,20 @@ package PageObjectModule;
 
 import java.io.FileNotFoundException;
 
+
 import org.apache.poi.ss.usermodel.CellValue;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
+import Apputils.Baseclass;
+import Apputils.Excel;
 
-import Utility.Baseclass;
-import Utility.Excel;
-
-public class PIM_page {
+public class PIM_page extends Baseclass {
 	WebDriver driver;
-	Excel XL= new Excel();
 	String filepath="D:\\Backupp\\Automation Testing\\Excel data.xlsx";
 	String Sheet = "sheet2";
-	Baseclass util= new Baseclass();
-	
+
 	@FindBy(linkText = "PIM")
 	WebElement PIM;
 	@FindBy(id="empsearch_employee_name_empName")
@@ -47,17 +45,17 @@ public PIM_page(WebDriver driver){
  }
  public void UserEnterempName() throws FileNotFoundException {
 	 
-	 PIMEmpName.sendKeys(XL.fetchExcelData(filepath, Sheet, 3, 1));
+	 PIMEmpName.sendKeys(Excel.fetchExcelData(filepath, Sheet, 3, 1));
  }
 
  public void UserEnterPIMId() {
 	 PIMId.sendKeys("101");
  }
  public void UserSelectempStatus() {
-	util.dropdowntext(PIMEmpStatus, "FULL TIME"); 
+	dropdowntext(PIMEmpStatus, "FULL TIME"); 
  }
  public void UserSelectinclude() {
-	 util.dropdowntext(PIMInclue, "Past Employees Only");
+  dropdowntext(PIMInclue, "Past Employees Only");
  }
  public void UserEnterSupervisorName() {
 	PIMSupervisorName.sendKeys("demo");
